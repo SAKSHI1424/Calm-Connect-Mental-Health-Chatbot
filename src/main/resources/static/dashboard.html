@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · Calm Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("cc-theme") || "dark"); } catch (e) {}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="dashboard.html"><span class="logo">🌿</span> Calm Connect</a>
+    <div class="nav-links">
+      <button id="themeBtn" class="theme-btn" type="button" title="Switch between light and dark">☀️</button>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="chat.html">Chat</a>
+      <a href="resources.html">Resources</a>
+      <button id="logoutBtn" type="button">Log out</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1><span id="greet">Hello</span>, <span class="grad-text" id="hello"></span></h1>
+    <p class="sub">How are you feeling right now?</p>
+
+    <div class="stat-strip">
+      <div class="tile"><b id="statCount">0</b><span>Check-ins in the last 7 days</span></div>
+      <div class="tile"><b id="statAvg">–</b><span>Average mood, last 7 days</span></div>
+      <div class="tile"><b id="statStreak">0</b><span>Day streak 🔥</span></div>
+    </div>
+
+    <div class="grid">
+      <!-- log a mood -->
+      <div class="card">
+        <h2>Log your mood</h2>
+        <form id="moodForm">
+          <div class="moods" id="moods"></div>
+          <div class="field">
+            <label for="note">Anything you want to note? (optional)</label>
+            <textarea id="note" maxlength="500" placeholder="What is on your mind?"></textarea>
+          </div>
+          <div class="msg-error" id="moodError"></div>
+          <button class="btn" type="submit">Save mood</button>
+        </form>
+      </div>
+
+      <!-- last 7 days -->
+      <div class="card">
+        <h2>Your last 7 days</h2>
+        <p class="sub" style="margin-bottom:0">Average mood per day (5 is great)</p>
+        <div class="bars" id="chart"></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- weekly summary -->
+      <div class="card">
+        <h2>Weekly summary</h2>
+        <p class="sub">Built automatically every Monday for the week before.</p>
+        <div id="summaryBox"><div class="empty">Loading...</div></div>
+        <div class="msg-error" id="summaryError"></div>
+        <button class="btn ghost" id="genSummary" type="button">Update summary for this week so far</button>
+      </div>
+
+      <!-- history -->
+      <div class="card">
+        <h2>Mood history</h2>
+        <p class="sub">Your latest entries</p>
+        <div class="scroll" id="history"><div class="empty">Loading...</div></div>
+      </div>
+    </div>
+
+    <div class="card breathe-card">
+      <div class="breathe"></div>
+      <div class="text">
+        <h2>Take a minute to breathe</h2>
+        <p class="sub" style="margin-bottom:6px">Feeling tense? Follow the circle: breathe in slowly as it grows, and out as it shrinks. Try it for one minute.</p>
+        <div class="breathe-label"><i class="in">Breathe in…</i><i class="out">Breathe out…</i></div>
+        <a class="btn ghost" href="resources.html" style="margin-top:10px;padding:8px 18px;font-size:14px">More calming videos and apps</a>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

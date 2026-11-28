@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calm Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("cc-theme") || "dark"); } catch (e) {}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="index.html"><span class="logo">🌿</span> Calm Connect</a>
+    <div class="nav-links">
+      <button id="themeBtn" class="theme-btn" type="button" title="Switch between light and dark">☀️</button>
+      <a href="resources.html">Resources</a>
+      <a href="login.html">Log in</a>
+      <a href="register.html" class="active">Create account</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="hero-wrap">
+      <div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+      <div class="hero">
+        <span class="badge">🌿 A calm space, just for you</span>
+        <h1>Take a breath. <span class="grad-text">Check in with yourself.</span></h1>
+        <p>Track how you feel, notice your week, and talk to a gentle, supportive chatbot whenever you need a quiet moment.</p>
+        <a class="btn" href="register.html">Get started</a>
+        <a class="btn ghost" href="login.html">I already have an account</a>
+        <div class="breathe-wrap">
+          <div class="breathe"></div>
+          <div class="breathe-label"><i class="in">Breathe in…</i><i class="out">Breathe out…</i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card feature">
+        <div class="icon">📈</div>
+        <h2>Mood tracker</h2>
+        <p class="sub" style="margin-bottom:0">Log your mood in a few seconds, add a note, and look back at your history and your last 7 days.</p>
+      </div>
+      <div class="card feature">
+        <div class="icon">🗓️</div>
+        <h2>Weekly summary</h2>
+        <p class="sub" style="margin-bottom:0">Every Monday the app builds a summary of your previous week, with your average mood and best and hardest days.</p>
+      </div>
+      <div class="card feature">
+        <div class="icon">💬</div>
+        <h2>Supportive chat</h2>
+        <p class="sub" style="margin-bottom:0">Talk things through and get simple wellness tips. If you are in crisis, it shows helplines straight away.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">How it works</h2>
+    <div class="grid">
+      <div class="card"><div class="step-num">1</div><h2>Log how you feel</h2><p class="sub" style="margin-bottom:0">Pick a mood from 1 to 5 and add a short note if you like.</p></div>
+      <div class="card"><div class="step-num">2</div><h2>See your week</h2><p class="sub" style="margin-bottom:0">Watch your chart fill up and read your automatic weekly summary.</p></div>
+      <div class="card"><div class="step-num">3</div><h2>Talk it through</h2><p class="sub" style="margin-bottom:0">Chat when you are stressed, anxious or low, and get ideas that help.</p></div>
+    </div>
+
+    <p class="disclaimer">Calm Connect is a supportive tool. It is not a medical service and does not replace a doctor or counsellor.<br>
+      If you need urgent help, press <b>Need help now?</b> at the bottom of the screen.</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

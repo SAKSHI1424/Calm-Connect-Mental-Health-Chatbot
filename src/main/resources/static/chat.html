@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat · Calm Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("cc-theme") || "dark"); } catch (e) {}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="dashboard.html"><span class="logo">🌿</span> Calm Connect</a>
+    <div class="nav-links">
+      <button id="themeBtn" class="theme-btn" type="button" title="Switch between light and dark">☀️</button>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="chat.html" class="active">Chat</a>
+      <a href="resources.html">Resources</a>
+      <button id="logoutBtn" type="button">Log out</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card chat-card">
+      <div class="chat-head">
+        <div class="avatar">🌿</div>
+        <div><b>Calm Connect</b><small>Here to listen</small></div>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="chips">
+        <button class="chip" type="button" data-text="I feel anxious">😰 I feel anxious</button>
+        <button class="chip" type="button" data-text="I am stressed about exams">📚 Exam stress</button>
+        <button class="chip" type="button" data-text="I feel low today">😔 I feel low</button>
+        <button class="chip" type="button" data-text="I can't sleep">🌙 I can’t sleep</button>
+        <button class="chip" type="button" data-text="Give me a wellness tip">💡 Give me a tip</button>
+      </div>
+
+      <form class="chat-form" id="chatForm">
+        <input id="chatInput" type="text" maxlength="1000" placeholder="Type how you are feeling..." autocomplete="off">
+        <button class="btn" id="sendBtn" type="submit">Send</button>
+      </form>
+    </div>
+    <p class="disclaimer">This chatbot is not a therapist or a doctor, and your chat messages are not saved.<br>Want more help? See <a href="resources.html">videos, apps and people to talk to</a>.</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

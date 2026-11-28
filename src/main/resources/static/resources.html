@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources · Calm Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("cc-theme") || "dark"); } catch (e) {}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="index.html"><span class="logo">🌿</span> Calm Connect</a>
+    <div class="nav-links">
+      <button id="themeBtn" class="theme-btn" type="button" title="Switch between light and dark">☀️</button>
+      <span id="navAuth"></span>
+      <a href="resources.html" class="active">Resources</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1>Resources for <span class="grad-text">feeling calmer</span></h1>
+    <p class="sub">Breathing and relaxation videos, free apps, and people you can talk to.</p>
+
+    <!-- always visible: people to talk to right now -->
+    <div class="card urgent" style="margin-bottom:26px">
+      <h2>Need to talk to someone right now?</h2>
+      <p class="sub" style="margin-bottom:6px">These helplines are free. If you are in immediate danger, call 112.</p>
+      <div id="urgentList">Loading...</div>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="chip active" type="button" data-filter="all">All</button>
+      <button class="chip" type="button" data-filter="breathing">🫧 Breathing</button>
+      <button class="chip" type="button" data-filter="calm">🌿 Calm down</button>
+      <button class="chip" type="button" data-filter="sleep">🌙 Sleep</button>
+      <button class="chip" type="button" data-filter="apps">📱 Apps</button>
+      <button class="chip" type="button" data-filter="professionals">💬 Talk to someone</button>
+    </div>
+
+    <div id="resList">
+      <section data-section="videos">
+        <h2 class="section-head">Videos on YouTube</h2>
+        <p class="sub">These buttons open a YouTube search, so you always see current videos. Pick one from a licensed therapist, a hospital or a well-known wellness organisation.</p>
+        <div class="grid res-grid" id="videoGrid"></div>
+      </section>
+
+      <section data-section="apps">
+        <h2 class="section-head">Apps</h2>
+        <div class="grid res-grid" id="appGrid"></div>
+      </section>
+
+      <section data-section="professionals">
+        <h2 class="section-head">Talk to a professional</h2>
+        <div class="grid res-grid" id="proGrid"></div>
+
+        <div class="card" style="margin-top:6px">
+          <h2>How to choose a therapist</h2>
+          <ul class="tip-list" id="tipList"></ul>
+        </div>
+      </section>
+    </div>
+
+    <p class="disclaimer" id="disclaimer"></p>
+  </div>
+
+  <script src="resources-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
